@@ -1,0 +1,979 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    background: #006b3c;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 24px;
+}
+
+.logo p {
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+
+/* HERO */
+
+/* =========================
+   HERO / BANNER
+========================= */
+
+.hero {
+    position: relative;
+    min-height: 650px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-image: url("../images/sekolah.jpg");
+    background-size: cover;
+    background-position: center;
+
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0, 50, 30, 0.90),
+            rgba(0, 70, 40, 0.60),
+            rgba(0, 0, 0, 0.30)
+        );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    width: 90%;
+    max-width: 900px;
+
+    color: white;
+    text-align: center;
+}
+
+.hero-subtitle {
+    display: inline-block;
+
+    color: #ffd700;
+    font-size: 15px;
+    font-weight: bold;
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 52px;
+    line-height: 1.15;
+
+    margin-bottom: 20px;
+}
+
+.hero h2 span {
+    color: #ffd700;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 0 auto 35px;
+
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 14px 28px;
+
+    background: #ffd700;
+    color: #222;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+.btn-outline {
+    background: transparent;
+    color: white;
+
+    border: 2px solid white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: #006b3c;
+}
+
+
+/* =========================
+   HERO MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        min-height: 570px;
+    }
+
+    .hero-content {
+        width: 92%;
+    }
+
+    .hero-subtitle {
+        font-size: 12px;
+        letter-spacing: 2px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-buttons .btn {
+        width: 220px;
+    }
+}
+
+/* SECTION */
+
+.section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #006b3c;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+
+/* CARD */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 300px;
+    padding: 25px;
+    border-radius: 10px;
+    background: #f5f5f5;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    color: #006b3c;
+    margin-bottom: 10px;
+}
+
+
+/* FOOTER */
+
+footer {
+    background: #003d25;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .section {
+        padding: 50px 7%;
+    }
+}
+/* =========================
+   NAVBAR PROFESIONAL
+========================= */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(0, 107, 60, 0.97);
+    backdrop-filter: blur(10px);
+    padding: 15px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #ffd700;
+    color: #006b3c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.logo-text h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+.logo-text span {
+    font-size: 11px;
+    opacity: 0.9;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    background: #ffd700;
+    color: #006b3c;
+}
+
+
+/* =========================
+   NAVBAR MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 12px 5%;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .logo-text h1 {
+        font-size: 18px;
+    }
+
+    .logo-text span {
+        font-size: 10px;
+    }
+
+    .navbar {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .navbar a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+}
+/* =========================
+   PROFIL SEKOLAH
+========================= */
+
+.profile-section {
+    padding: 90px 8%;
+    background: #ffffff;
+}
+
+.profile-container {
+    max-width: 1150px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+
+    align-items: center;
+}
+
+.profile-image {
+    position: relative;
+}
+
+.profile-image img {
+    width: 100%;
+    height: 400px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+.profile-image::after {
+    content: "";
+
+    position: absolute;
+
+    width: 100%;
+    height: 100%;
+
+    border: 4px solid #ffd700;
+
+    border-radius: 15px;
+
+    top: 15px;
+    left: 15px;
+
+    z-index: -1;
+}
+
+.profile-content {
+    text-align: left;
+}
+
+.section-label {
+    color: #006b3c;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    letter-spacing: 2px;
+}
+
+.profile-content h2 {
+    font-size: 38px;
+
+    color: #006b3c;
+
+    margin: 10px 0 20px;
+}
+
+.profile-content p {
+    color: #555;
+
+    margin-bottom: 18px;
+
+    line-height: 1.8;
+}
+
+
+/* =========================
+   VISI & MISI
+========================= */
+
+.vision-mission {
+    max-width: 1150px;
+
+    margin: 80px auto 0;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap: 30px;
+}
+
+.vision,
+.mission {
+    display: flex;
+
+    gap: 20px;
+
+    padding: 35px;
+
+    border-radius: 12px;
+
+    background: #f7f9f8;
+
+    border-left: 5px solid #006b3c;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.06);
+}
+
+.vm-icon {
+    min-width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    background: #006b3c;
+
+    color: #ffd700;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.vision h3,
+.mission h3 {
+    color: #006b3c;
+
+    margin-bottom: 10px;
+
+    font-size: 24px;
+}
+
+.vision p,
+.mission li {
+    color: #555;
+
+    line-height: 1.7;
+}
+
+.mission ul {
+    padding-left: 20px;
+}
+
+.mission li {
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   PROFIL MOBILE
+========================= */
+
+@media (max-width: 768px) {
+
+    .profile-section {
+        padding: 60px 6%;
+    }
+
+    .profile-container {
+        grid-template-columns: 1fr;
+
+        gap: 40px;
+    }
+
+    .profile-image img {
+        height: 280px;
+    }
+
+    .profile-content h2 {
+        font-size: 30px;
+    }
+
+    .vision-mission {
+        grid-template-columns: 1fr;
+
+        margin-top: 50px;
+    }
+
+    .vision,
+    .mission {
+        padding: 25px;
+    }
+}
+/* =========================
+   PROGRAM KEAHLIAN
+========================= */
+
+.major-section {
+    padding: 90px 8%;
+    background: #f5f8f6;
+}
+
+.major-header {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.major-header h2 {
+    font-size: 38px;
+    color: #006b3c;
+    margin: 10px 0 15px;
+}
+
+.major-header h2 span {
+    color: #222;
+}
+
+.major-header p {
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* CONTAINER */
+
+.major-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 30px;
+}
+
+
+/* CARD */
+
+.major-card {
+    background: white;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+
+    transition: 0.35s;
+}
+
+.major-card:hover {
+    transform: translateY(-8px);
+
+    box-shadow: 0 18px 40px rgba(0,0,0,0.14);
+}
+
+
+/* IMAGE */
+
+.major-image {
+    height: 260px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.major-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.major-card:hover .major-image img {
+    transform: scale(1.08);
+}
+
+
+/* BADGE */
+
+.major-badge {
+    position: absolute;
+
+    left: 20px;
+    bottom: 20px;
+
+    padding: 10px 18px;
+
+    background: #ffd700;
+
+    color: #006b3c;
+
+    font-weight: bold;
+
+    border-radius: 6px;
+}
+
+
+/* CONTENT */
+
+.major-content {
+    padding: 30px;
+}
+
+.major-content h3 {
+    color: #006b3c;
+
+    font-size: 23px;
+
+    margin-bottom: 12px;
+}
+
+.major-content p {
+    color: #666;
+
+    line-height: 1.7;
+
+    margin-bottom: 20px;
+}
+
+.major-link {
+    color: #006b3c;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.major-link:hover {
+    color: #d4a900;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .major-section {
+        padding: 60px 6%;
+    }
+
+    .major-header h2 {
+        font-size: 30px;
+    }
+
+    .major-container {
+        grid-template-columns: 1fr;
+    }
+
+    .major-image {
+        height: 220px;
+    }
+}
+/* =========================
+   STATISTIK SEKOLAH
+========================= */
+
+.stats-section {
+    background: #006b3c;
+    padding: 55px 8%;
+}
+
+.stats-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+}
+
+.stat-item {
+    text-align: center;
+    color: white;
+
+    padding: 15px;
+
+    border-right: 1px solid rgba(255,255,255,0.2);
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-number {
+    color: #ffd700;
+
+    font-size: 38px;
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.stat-title {
+    font-size: 15px;
+    opacity: 0.95;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 768px) {
+
+    .stats-section {
+        padding: 45px 5%;
+    }
+
+    .stats-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stat-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .stat-number {
+        font-size: 30px;
+    }
+}
+/* =========================
+   BERITA SEKOLAH
+========================= */
+
+.news-section {
+    padding: 90px 8%;
+    background: #ffffff;
+}
+
+.news-header {
+    max-width: 750px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.news-header h2 {
+    font-size: 38px;
+    color: #006b3c;
+    margin: 10px 0 15px;
+}
+
+.news-header h2 span {
+    color: #222;
+}
+
+.news-header p {
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* CONTAINER */
+
+.news-container {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+
+/* CARD */
+
+.news-card {
+    background: white;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+
+    transition: 0.3s;
+}
+
+.news-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 15px 35px rgba(0,0,0,0.13);
+}
+
+
+/* IMAGE */
+
+.news-image {
+    height: 210px;
+
+    position: relative;
+
+    overflow: hidden;
+}
+
+.news-image img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.news-card:hover .news-image img {
+    transform: scale(1.08);
+}
+
+
+/* CATEGORY */
+
+.news-category {
+    position: absolute;
+
+    left: 15px;
+    top: 15px;
+
+    background: #ffd700;
+    color: #006b3c;
+
+    padding: 6px 12px;
+
+    border-radius: 5px;
+
+    font-size: 12px;
+    font-weight: bold;
+}
+
+
+/* CONTENT */
+
+.news-content {
+    padding: 25px;
+}
+
+.news-date {
+    color: #888;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+.news-content h3 {
+    color: #006b3c;
+
+    font-size: 20px;
+
+    margin-bottom: 10px;
+}
+
+.news-content p {
+    color: #666;
+
+    line-height: 1.7;
+
+    margin-bottom: 18px;
+}
+
+.news-link {
+    color: #006b3c;
+
+    text-decoration: none;
+
+    font-weight: bold;
+
+    font-size: 14px;
+}
+
+.news-link:hover {
+    color: #d4a900;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 900px) {
+
+    .news-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .news-section {
+        padding: 60px 6%;
+    }
+
+    .news-header h2 {
+        font-size: 30px;
+    }
+
+    .news-container {
+        grid-template-columns: 1fr;
+    }
+}
